@@ -36,7 +36,7 @@ EditText name, city, email, mobile;
                     if(name.getText().toString().equals("") && city.getText().toString().equals("") && email.getText().toString().equals("") && mobile.getText().toString().equals("")){
                         Toast.makeText(MainActivity.this, "The Data Not Enter in these", Toast.LENGTH_SHORT).show();
                     }else{
-                        Toast.makeText(MainActivity.this, "Name - " + name.getText().toString() + "\n City - " + city.getText().toString() + "Email - " + email.getText().toString() + "Mobiel N.o - " + mobile.getText().toString(), Toast.LENGTH_LONG).show();
+                        Toast.makeText(MainActivity.this, "Name - " + name.getText().toString() + " City - " + city.getText().toString() + "Email - " + email.getText().toString() + "Mobiel N.o - " + mobile.getText().toString(), Toast.LENGTH_LONG).show();
                     }
                 }
             });
